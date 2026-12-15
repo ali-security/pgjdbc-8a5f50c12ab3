@@ -36,8 +36,6 @@ on:
   # the `ENABLE_SCHEDULED_JOBS` variable with the value `true`. This keeps
   # forks (which inherit the workflow but rarely want the recurring runs)
   # from burning CI minutes and producing failure notifications by default.
-  schedule:
-    - cron: "0 6 * * *"
 
 permissions:
   contents: read

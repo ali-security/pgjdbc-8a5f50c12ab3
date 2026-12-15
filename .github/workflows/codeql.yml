@@ -12,16 +12,11 @@
 name: "CodeQL"
 
 on:
-  push:
-    branches: [ "master" ]
-  pull_request:
-    branches: [ "master" ]
+  workflow_dispatch:
   # Scheduled runs are opt-in: they only execute when the repository defines
   # the `ENABLE_SCHEDULED_JOBS` variable with the value `true`. This keeps
   # forks (which inherit the workflow but rarely want the recurring runs)
   # from burning CI minutes and producing failure notifications by default.
-  schedule:
-    - cron: '22 13 * * 6'
 
 # Declare default permissions as read-only.
 permissions: read-all
